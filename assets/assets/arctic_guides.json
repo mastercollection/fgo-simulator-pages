@@ -1,0 +1,148 @@
+[
+  {
+    "id": 11630,
+    "party": [
+      {
+        "name": "블라드 3세",
+        "friend": false,
+        "requirements": "Lv.90 · 보구 4 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
+        "gear": "아이스 워리어 최대해방 Lv.100"
+      },
+      {
+        "name": "알트리아 캐스터",
+        "friend": true,
+        "requirements": "Lv.90 · 보구 5 · 스킬 10/10/10 · 어펜드 0/6/0 · 공격 포우 1000",
+        "gear": "자유"
+      },
+      {
+        "name": "알트리아 캐스터",
+        "friend": false,
+        "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/6/0 · 공격 포우 1000",
+        "gear": "자유"
+      }
+    ],
+    "mystic": "2004년의 단편 Lv.10",
+    "cost": 44,
+    "free": 1,
+    "supportFree": true,
+    "turns": [
+      [
+        {"type":"skill","actor":2,"skill":3,"target":1,"detail":"아츠 성능 증가 및 무적 부여"},
+        {"type":"skill","actor":3,"skill":3,"target":1,"detail":"아츠 성능 증가 및 무적 부여"},
+        {"type":"skill","actor":2,"skill":2,"target":2,"detail":"NP 충전 및 아군 전체 NP 획득량 증가"},
+        {"type":"skill","actor":3,"skill":2,"target":2,"detail":"NP 충전 및 아군 전체 NP 획득량 증가"},
+        {"type":"skill","actor":1,"skill":1,"target":null,"detail":"자신의 NP 충전 및 적 차지 감소"},
+        {"type":"skill","actor":1,"skill":2,"target":null,"detail":"자신의 공격력 및 방어력 증가"},
+        {"type":"skill","actor":1,"skill":3,"target":null,"detail":"자신의 근성 및 NP 획득량 증가"},
+        {"type":"skill","actor":null,"skill":3,"target":1,"detail":"NP 획득량 증가"},
+        {"type":"np","actors":[1]}
+      ],
+      [
+        {"type":"skill","actor":2,"skill":1,"target":null,"detail":"아군 전체 NP 충전 및 공격력 증가"},
+        {"type":"np","actors":[1]}
+      ],
+      [
+        {"type":"skill","actor":3,"skill":1,"target":null,"detail":"아군 전체 NP 충전 및 공격력 증가"},
+        {"type":"skill","actor":null,"skill":1,"target":1,"detail":"보구 위력 증가"},
+        {"type":"np","actors":[2,1]}
+      ]
+    ]
+  },
+  {
+    "id": 11916,
+    "party": [
+      {
+        "name": "블라드 3세",
+        "friend": false,
+        "requirements": "Lv.90 · 보구 3 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
+        "gear": "아이스 워리어 최대해방 Lv.15"
+      },
+      {
+        "name": "알트리아 캐스터",
+        "friend": false,
+        "requirements": "Lv.120 · 보구 2 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 2000",
+        "gear": "자유"
+      },
+      {
+        "name": "알트리아 캐스터",
+        "friend": true,
+        "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/0/0 · 공격 포우 1000",
+        "gear": "자유"
+      }
+    ],
+    "mystic": "2004년의 단편 Lv.10",
+    "cost": 44,
+    "free": 1,
+    "supportFree": true,
+    "turns": [
+      [
+        {"type":"skill","actor":1,"skill":1,"target":null,"detail":"자신의 NP 충전 및 적 차지 감소"},
+        {"type":"skill","actor":1,"skill":2,"target":null,"detail":"자신의 공격력 및 방어력 증가"},
+        {"type":"skill","actor":1,"skill":3,"target":null,"detail":"자신의 근성 및 NP 획득량 증가"},
+        {"type":"skill","actor":2,"skill":3,"target":1,"detail":"아츠 성능 증가 및 무적 부여"},
+        {"type":"skill","actor":3,"skill":3,"target":1,"detail":"아츠 성능 증가 및 무적 부여"},
+        {"type":"skill","actor":2,"skill":2,"target":2,"detail":"NP 충전 및 아군 전체 NP 획득량 증가"},
+        {"type":"skill","actor":3,"skill":2,"target":2,"detail":"NP 충전 및 아군 전체 NP 획득량 증가"},
+        {"type":"skill","actor":null,"skill":3,"target":1,"detail":"NP 획득량 증가"},
+        {"type":"np","actors":[1]}
+      ],
+      [
+        {"type":"skill","actor":2,"skill":1,"target":null,"detail":"아군 전체 NP 충전 및 공격력 증가"},
+        {"type":"np","actors":[1]}
+      ],
+      [
+        {"type":"skill","actor":3,"skill":1,"target":null,"detail":"아군 전체 NP 충전 및 공격력 증가"},
+        {"type":"skill","actor":null,"skill":1,"target":1,"detail":"보구 위력 증가"},
+        {"type":"np","actors":[2,1]}
+      ]
+    ]
+  },
+  {
+    "id": 13721,
+    "party": [
+      {
+        "name": "아시야 도만",
+        "friend": false,
+        "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
+        "gear": "피스트 오브 헤일 최대해방 Lv.100"
+      },
+      {
+        "name": "사카타 킨토키",
+        "friend": true,
+        "requirements": "Lv.100 · 보구 2 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
+        "gear": "아이스 워리어 최대해방 Lv.100"
+      },
+      {
+        "name": "오베론",
+        "friend": false,
+        "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/0/0 · 공격 포우 1000",
+        "gear": "자유"
+      }
+    ],
+    "mystic": "소야고교 학생복 Lv.10",
+    "cost": 44,
+    "free": 1,
+    "supportFree": false,
+    "turns": [
+      [
+        {"type":"skill","actor":null,"skill":2,"target":null,"detail":"적 즉사 내성 감소 및 스타 획득"},
+        {"type":"skill","actor":1,"skill":3,"target":null,"detail":"자신의 NP 충전 및 혼돈·악 아군 공격력 증가"},
+        {"type":"np","actors":[1]}
+      ],
+      [
+        {"type":"skill","actor":3,"skill":1,"target":null,"detail":"아군 전체 NP 충전 및 보구 위력 증가"},
+        {"type":"skill","actor":null,"skill":3,"target":2,"detail":"NP 충전 및 정신이상 해제"},
+        {"type":"np","actors":[2]}
+      ],
+      [
+        {"type":"skill","actor":2,"skill":1,"target":null,"detail":"자신의 공격력 증가"},
+        {"type":"skill","actor":2,"skill":2,"target":null,"detail":"자신의 NP 충전"},
+        {"type":"skill","actor":3,"skill":2,"target":2,"detail":"NP 충전"},
+        {"type":"skill","actor":3,"skill":3,"target":2,"detail":"버스터 성능 및 보구 위력 버프 증폭"},
+        {"type":"skill","actor":1,"skill":1,"target":null,"detail":"적 전체 공격력 및 방어력 감소"},
+        {"type":"skill","actor":null,"skill":1,"target":2,"detail":"버스터 성능 증가 및 HP 회복"},
+        {"type":"np","actors":[2]}
+      ]
+    ]
+  }
+]
