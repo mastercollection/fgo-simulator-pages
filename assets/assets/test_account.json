@@ -14,6 +14,7 @@
         {"id": 20003, "svtId": 9403520, "lv": 20, "limitCount": 4}
       ],
       "userSvtStorage": [],
+      "userEquip": [{"id": 301, "equipId": 1, "lv": 5}],
       "userSvtAppendPassiveSkill": [{"svtId": 101200, "unlockNums": [100, 101]}],
       "userSvtAppendPassiveSkillLv": [{"userSvtId": 10001, "appendPassiveSkillNums": [101, 100], "appendPassiveSkillLvs": [10, 1]}],
       "userQuest": [
