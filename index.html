@@ -10,9 +10,55 @@
     <title>한그오 클리어 플래너</title>
     <style>
       html, body { margin: 0; background: #f2f5f7; }
+      #startup { position: fixed; inset: 0; z-index: 10; display: grid; place-content: center; padding: 24px; color: #152b40; background: #f2f5f7; font: 16px/1.5 system-ui, sans-serif; }
+      #startup h1 { font-size: 22px; margin: 0; }
+      #startup a { color: #096867; }
     </style>
   </head>
   <body>
-    <script src="flutter_bootstrap.js" async></script>
+    <main id="startup">
+      <h1>한그오 클리어 플래너</h1>
+      <p id="notice" role="status">편성 화면을 불러오는 중입니다…</p>
+      <a id="retry" hidden>호환 모드로 열기</a>
+      <noscript>편성 계산에는 자바스크립트가 필요합니다.</noscript>
+    </main>
+    <script>
+      const startup = document.getElementById('startup');
+      const notice = document.getElementById('notice');
+      const retry = document.getElementById('retry');
+      const retryUrl = new URL(location.href);
+      const compat = retryUrl.searchParams.get('compat') === '1';
+      retryUrl.searchParams.set('compat', '1');
+      retry.href = retryUrl.href;
+      if (compat) retry.textContent = '다시 불러오기';
+
+      function showProblem(message) {
+        notice.textContent = message;
+        retry.hidden = false;
+      }
+
+      const timer = setTimeout(() => showProblem('화면을 여는 데 시간이 걸리고 있습니다.'), 12000);
+      window.addEventListener('flutter-first-frame', () => {
+        clearTimeout(timer);
+        startup.remove();
+      }, {once: true});
+      function loadingFailed(message) {
+        clearTimeout(timer);
+        showProblem(message);
+      }
+      if (typeof WebAssembly === 'undefined' ||
+          !WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0]))) {
+        loadingFailed('이 브라우저에서 WebAssembly를 사용할 수 없습니다. WebAssembly를 지원하는 브라우저에서 이 주소를 열어 주세요.');
+        retry.hidden = true;
+      } else {
+        window.addEventListener('unhandledrejection', () => {
+          if (startup.isConnected) loadingFailed('편성 화면을 시작하지 못했습니다.');
+        });
+        const script = document.createElement('script');
+        script.src = 'flutter_bootstrap.js?v=2';
+        script.onerror = () => loadingFailed('앱 시작 파일을 받지 못했습니다. 연결을 확인한 뒤 다시 열어 주세요.');
+        document.body.append(script);
+      }
+    </script>
   </body>
 </html>
