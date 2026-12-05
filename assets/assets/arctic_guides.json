@@ -4,18 +4,22 @@
     "party": [
       {
         "name": "블라드 3세",
+        "servantId": 700700,
         "friend": false,
         "requirements": "Lv.90 · 보구 4 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
-        "gear": "아이스 워리어 최대해방 Lv.100"
+        "gear": "아이스 워리어 최대해방 Lv.100",
+        "combatGearId": 9406360
       },
       {
         "name": "알트리아 캐스터",
+        "servantId": 504500,
         "friend": true,
         "requirements": "Lv.90 · 보구 5 · 스킬 10/10/10 · 어펜드 0/6/0 · 공격 포우 1000",
         "gear": "자유"
       },
       {
         "name": "알트리아 캐스터",
+        "servantId": 504500,
         "friend": false,
         "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/6/0 · 공격 포우 1000",
         "gear": "자유"
@@ -53,18 +57,22 @@
     "party": [
       {
         "name": "블라드 3세",
+        "servantId": 700700,
         "friend": false,
         "requirements": "Lv.90 · 보구 3 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
-        "gear": "아이스 워리어 최대해방 Lv.15"
+        "gear": "아이스 워리어 최대해방 Lv.15",
+        "combatGearId": 9406360
       },
       {
         "name": "알트리아 캐스터",
+        "servantId": 504500,
         "friend": false,
         "requirements": "Lv.120 · 보구 2 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 2000",
         "gear": "자유"
       },
       {
         "name": "알트리아 캐스터",
+        "servantId": 504500,
         "friend": true,
         "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/0/0 · 공격 포우 1000",
         "gear": "자유"
@@ -102,18 +110,23 @@
     "party": [
       {
         "name": "아시야 도만",
+        "servantId": 1001000,
         "friend": false,
         "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
-        "gear": "피스트 오브 헤일 최대해방 Lv.100"
+        "gear": "피스트 오브 헤일 최대해방 Lv.100",
+        "combatGearId": 9406350
       },
       {
         "name": "사카타 킨토키",
+        "servantId": 700600,
         "friend": true,
         "requirements": "Lv.100 · 보구 2 · 스킬 10/10/10 · 어펜드 0/10/0 · 공격 포우 1000",
-        "gear": "아이스 워리어 최대해방 Lv.100"
+        "gear": "아이스 워리어 최대해방 Lv.100",
+        "combatGearId": 9406360
       },
       {
         "name": "오베론",
+        "servantId": 2800100,
         "friend": false,
         "requirements": "Lv.90 · 보구 1 · 스킬 10/10/10 · 어펜드 0/0/0 · 공격 포우 1000",
         "gear": "자유"
