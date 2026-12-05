@@ -1,0 +1,25 @@
+{
+  "_fgoSimulatorTestAccount": true,
+  "response": [{"nid": "login", "resCode": "00"}],
+  "cache": {
+    "replaced": {
+      "userSvt": [
+        {"id": 10001, "svtId": 101200, "lv": 70, "limitCount": 4, "adjustAtk": 100, "skillLv1": 10, "skillLv2": 10, "skillLv3": 9, "treasureDeviceLv1": 5},
+        {"id": 10002, "svtId": 2800100, "lv": 90, "limitCount": 4, "adjustAtk": 100, "skillLv1": 10, "skillLv2": 10, "skillLv3": 10, "treasureDeviceLv1": 1},
+        {"id": 10003, "svtId": 200100, "lv": 80, "limitCount": 4, "adjustAtk": 100, "skillLv1": 10, "skillLv2": 6, "skillLv3": 9, "treasureDeviceLv1": 2},
+        {"id": 10004, "svtId": 800100, "lv": 80, "limitCount": 4, "adjustAtk": 100, "skillLv1": 10, "skillLv2": 10, "skillLv3": 10, "treasureDeviceLv1": 3},
+        {"id": 10005, "svtId": 201300, "lv": 60, "limitCount": 4, "adjustAtk": 100, "skillLv1": 1, "skillLv2": 1, "skillLv3": 10, "treasureDeviceLv1": 5},
+        {"id": 20001, "svtId": 9406360, "lv": 100, "limitCount": 4},
+        {"id": 20002, "svtId": 9401970, "lv": 20, "limitCount": 4},
+        {"id": 20003, "svtId": 9403520, "lv": 20, "limitCount": 4}
+      ],
+      "userSvtStorage": [],
+      "userSvtAppendPassiveSkill": [{"svtId": 101200, "unlockNums": [100, 101]}],
+      "userSvtAppendPassiveSkillLv": [{"userSvtId": 10001, "appendPassiveSkillNums": [101, 100], "appendPassiveSkillLvs": [10, 1]}],
+      "userQuest": [
+        {"questId": 91101201, "questPhase": 1, "clearNum": 1},
+        {"questId": 94059003, "questPhase": 3, "clearNum": 1}
+      ]
+    }
+  }
+}
