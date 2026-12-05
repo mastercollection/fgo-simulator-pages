@@ -19,7 +19,7 @@
     <main id="startup">
       <h1>한그오 클리어 플래너</h1>
       <p id="notice" role="status">편성 화면을 불러오는 중입니다…</p>
-      <a id="basic" href="https://mastercollection.github.io/fgo-simulator-pages/planner.html">기다리지 않고 기본 편성 화면 열기</a>
+      <a id="basic" href="https://mastercollection.github.io/fgo-simulator-pages/planner-lite.html">간편 편성 화면 열기</a>
       <a id="retry" hidden>호환 모드로 열기</a>
       <noscript>편성 계산에는 자바스크립트가 필요합니다.</noscript>
     </main>
@@ -28,7 +28,7 @@
       const notice = document.getElementById('notice');
       const retry = document.getElementById('retry');
       if (location.protocol !== 'file:') {
-        document.getElementById('basic').href = new URL('planner.html', document.baseURI).href;
+        document.getElementById('basic').href = new URL('planner-lite.html', document.baseURI).href;
       }
       const retryUrl = new URL(location.href);
       const compat = retryUrl.searchParams.get('compat') === '1';
@@ -42,7 +42,7 @@
       }
 
       function openBasicPlanner() {
-        location.replace(new URL('planner.html', document.baseURI));
+        location.replace(new URL('planner-lite.html', document.baseURI));
       }
       const timer = setTimeout(openBasicPlanner, 12000);
       window.addEventListener('flutter-first-frame', () => {
@@ -55,11 +55,11 @@
       if (location.protocol === 'file:') {
         clearTimeout(timer);
         const sourceTemplate = document.querySelector('base').getAttribute('href').startsWith('$');
-        const entry = sourceTemplate
+        const entry = navigator.onLine
           ? new URL('https://mastercollection.github.io/fgo-simulator-pages/')
-          : new URL('planner.html', location.href);
+          : new URL(sourceTemplate ? '../build/web/planner-lite.html' : 'planner-lite.html', location.href);
         entry.search = location.search;
-        entry.hash = location.hash || (sourceTemplate ? '#/battle' : '');
+        entry.hash = location.hash;
         location.replace(entry.href);
       } else if (typeof WebAssembly === 'undefined' ||
           !WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0]))) {
